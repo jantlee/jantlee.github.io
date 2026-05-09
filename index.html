@@ -1,23 +1,190 @@
----
-layout: default
----
+<!DOCTYPE HTML>
+<!--
+	Based on Read Only by HTML5 UP (html5up.net | @ajlkn)
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>J. Lee | Metadata & Knowledge Management</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="assets/css/main.css?v=11" />
+		<link rel="stylesheet" href="assets/css/custom-a.css?v=1" />
+	</head>
+	<body class="is-preload">
 
-<div class="home">
+		<!-- Header / Sidebar -->
+			<section id="header">
+				<header>
+					<h1 id="logo"><a href="#">J. Lee</a></h1>
+					<p>Metadata & Knowledge Management</p>
+				</header>
+				<nav id="nav">
+					<ul>
+						<li><a href="#work" class="active">Selected Work</a></li>
+						<li><a href="#resume">Resume</a></li>
+						<li><a href="#education">Education</a></li>
+						<li><a href="#about">About</a></li>
+						<li><a href="#contact">Contact</a></li>
+					</ul>
+				</nav>
+				<footer>
+					<ul class="icons">
+						<li><a href="https://github.com/jantlee" class="icon brands fa-github"><span class="label">Github</span></a></li>
+						<li><a href="mailto:contact@jantlee.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+					</ul>
+				</footer>
+			</section>
 
-  <h1 class="page-heading">Posts</h1>
+		<!-- Wrapper -->
+			<div id="wrapper">
 
-  <ul class="post-list">
-    {% for post in site.posts %}
-      <li>
-        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
+				<!-- Main -->
+					<div id="main">
 
-        <h2>
-          <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        </h2>
-      </li>
-    {% endfor %}
-  </ul>
+						<!-- Hero -->
+							<section id="hero">
+								<div class="container">
+									<header class="major">
+										<h2>Metadata & <em>Knowledge Management</em></h2>
+										<p>Building systems that make information findable.</p>
+									</header>
+									<p>Taxonomy design, digital asset management, metadata quality, and information architecture.</p>
+								</div>
+							</section>
 
-  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
+						<!-- Top Nav -->
+							<nav id="topnav">
+								<ul>
+									<li><a href="#work">Selected Work</a></li>
+									<li><a href="#resume">Resume</a></li>
+									<li><a href="#education">Education</a></li>
+									<li><a href="#about">About</a></li>
+									<li><a href="#contact">Contact</a></li>
+								</ul>
+							</nav>
 
-</div>
+						<!-- Selected Work -->
+							<section id="work">
+								<div class="container">
+									<h3>Selected Work</h3>
+									<p>Portfolio pieces demonstrating cataloging, metadata transformation, and technical skills.</p>
+									<div class="features">
+										<article>
+											<div class="inner">
+												<h4><a href="#">01 &mdash; Annotated Original Cataloging Set</a></h4>
+												<p>10-15 MARC records across formats (monograph, serial, AV, digital object, French-language item). Each record annotated with decision rationale: subject heading choices, content/media/carrier combinations, judgment vs. rule-following.</p>
+												<span class="tags">RDA &middot; MARC &middot; LCSH &middot; Original Cataloging</span>
+											</div>
+										</article>
+										<article>
+											<div class="inner">
+												<h4><a href="#">02 &mdash; Copy Cataloging Before/After</a></h4>
+												<p>5 WorldCat records pulled, evaluated, edited to spec. Annotations showing what changed and why. Demonstrates production workflow and judgment.</p>
+												<span class="tags">OCLC &middot; Copy Cataloging &middot; Quality Control</span>
+											</div>
+										</article>
+										<article>
+											<div class="inner">
+												<h4><a href="#">03 &mdash; Batch Metadata Cleanup</a></h4>
+												<p>LC bulk MARC records cleaned in MarcEdit. Before/after documentation with methodology. Demonstrates speed and QC instinct.</p>
+												<span class="tags">MarcEdit &middot; Batch Processing &middot; MARC</span>
+											</div>
+										</article>
+										<article>
+											<div class="inner">
+												<h4><a href="#">04 &mdash; Schema Crosswalk</a></h4>
+												<p>One object described in MARC, Dublin Core, and MODS with explicit field mapping and notes on semantic loss. Demonstrates interoperability thinking.</p>
+												<span class="tags">MARC &middot; MODS &middot; Dublin Core &middot; Crosswalking</span>
+											</div>
+										</article>
+										<article>
+											<div class="inner">
+												<h4><a href="#">05 &mdash; RDF Triples + Metadata QC Analysis</a></h4>
+												<p>RDF triple statements for digital collection using LCNA/LCSH authorities. Subject heading inconsistencies across contributing institutions surfaced as metadata quality assessment.</p>
+												<span class="tags">RDF &middot; LCSH &middot; LCNA &middot; Quality Assessment</span>
+											</div>
+										</article>
+										<article class="placeholder">
+											<div class="inner">
+												<h4><a href="#">06 &mdash; Python Metadata Script</a></h4>
+												<p>Practical tool solving a specific library pain point. GitHub repo with README.</p>
+												<span class="tags">Python &middot; MARC &middot; Automation</span>
+											</div>
+										</article>
+									</div>
+								</div>
+							</section>
+
+						<!-- Resume -->
+							<section id="resume">
+								<div class="container">
+									<h3>Resume</h3>
+									<p>Metadata, taxonomy, DAM, knowledge management.<br>Available for remote contract work.</p>
+									<ul class="actions">
+										<li><a href="assets/resume.pdf" class="button primary icon solid fa-download" download>Download PDF</a></li>
+									</ul>
+								</div>
+							</section>
+
+						<!-- Education -->
+							<section id="education">
+								<div class="container">
+									<h3>Education</h3>
+									<div class="education-entry">
+										<h4>Master of Library & Information Science</h4>
+										<p class="school">Dominican University &middot; In Progress &middot; Expected December 2027</p>
+										<p>Metadata, digital curation, and knowledge organization.</p>
+									</div>
+									<div class="education-entry">
+										<h4>Bachelor of Arts, Philosophy</h4>
+										<p class="school">University of New Orleans &middot; 2019</p>
+										<p>Formal logic, ontology, database systems. Senior thesis with oral defense.</p>
+									</div>
+								</div>
+							</section>
+
+						<!-- About -->
+							<section id="about">
+								<div class="container">
+									<h3>About</h3>
+									<p>Philosophy degree, which mostly means I'm trained to take things apart and figure out why they work (or why they don't). Ontology is ontology whether you're reading Aristotle or writing Dublin Core.</p>
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+								</div>
+							</section>
+
+						<!-- Contact -->
+							<section id="contact">
+								<div class="container">
+									<h3>Contact</h3>
+									<p><a href="mailto:contact@jantlee.com">contact@jantlee.com</a></p>
+								</div>
+							</section>
+
+					</div>
+
+				<!-- Footer -->
+					<section id="footer">
+						<div class="container">
+							<ul class="copyright">
+								<li>&copy; 2026 J. Lee</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</section>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
